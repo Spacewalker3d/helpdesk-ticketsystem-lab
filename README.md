@@ -22,5 +22,19 @@ Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bi
 - **Problem:** Beim `git push` wurde mein Passwort abgelehnt.
 - **Lösung:** Personal Access Token erstellt und als Passwort benutzt.
 
+### 2. GitHub-Fehler 403 beim Push
+- **Problem:** Der Login klappte, aber der Push wurde abgelehnt.
+- **Ursache:** Das Token hatte keine Rechte ("public access").
+- **Lösung:** Nur den Scope `repo` aktiviert.
+
+### 3. PHP 8.5 passt nicht zu osTicket
+- **Problem:** Auf meinem ersten Ubuntu lief PHP 8.5.4, osTicket 1.18.4 unterstützt nur PHP 8.2 bis 8.4.
+- **Lösung:** Zweites WSL-Ubuntu 24.04 LTS mit PHP 8.3 aufgesetzt.
+
+### Apache-default-page
+![Screenshot 1](01-apache-default-page.png.png)
+![Screenshot 2](02-apache-default-page.png.png)
+![Screenshot 3](03-apache-default-page.png.png)
+
 ## Status
 In Arbeit
