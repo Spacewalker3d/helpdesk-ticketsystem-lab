@@ -3,8 +3,7 @@
 Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bis zur Lösung praktisch zu üben.
 
 ## Ziel
-- Verstehen, wie ein Ticketsystem im IT-Support funktioniert
-- Tickets erfassen, priorisieren, bearbeiten und eskalieren
+- Verstehen, wie ein Ticketsystem im IT-Support funktionier- Tickets erfassen, priorisieren, bearbeiten und eskalieren
 - Eigene Lösungen dokumentieren
 
 ## Umgebung
@@ -32,10 +31,10 @@ Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bi
 - **Lösung:** Zweites WSL-Ubuntu 24.04 LTS mit PHP 8.3 aufgesetzt.
 
 ### Apache-default-page
-## Screenshots
-![Screenshot 1](screenshots/01-screenshot.png)
-![Screenshot 2](screenshots/02-screenshot.png)
-![Screenshot 3](screenshots/03-screenshot.png)
+![Apache Startseite](screenshots/01-apache-default-page.png)
+![Screenshot 2](screenshots/02-NAME.png)
+![Screenshot 3](screenshots/03-NAME.png)
+
 
 ## Status
 In Arbeit
