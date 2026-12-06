@@ -32,9 +32,7 @@ Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bi
 - **Lösung:** Zweites WSL-Ubuntu 24.04 LTS mit PHP 8.3 aufgesetzt.
 
 ### Apache-default-page
-01-apache-default-page.png
-02-NAME.png
-03-NAME.png
+![Apache Startseite](01-apache-default-page.png.png)
 
 ## Status
 In Arbeit
