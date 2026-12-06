@@ -15,5 +15,12 @@ Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bi
 | Linux-Umgebung | [Ubuntu 24.04.1 LTS] |
 | Ticketsystem | osTicket (Installation folgt) |
 
+
+## Probleme und Lösungen
+
+### 1. GitHub-Login: "Password authentication is not supported"
+- **Problem:** Beim `git push` wurde mein Passwort abgelehnt.
+- **Lösung:** Personal Access Token erstellt und als Passwort benutzt.
+
 ## Status
 In Arbeit
