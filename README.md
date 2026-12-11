@@ -47,6 +47,7 @@ Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bi
 ## Geschlossenes Ticket
 <img width="1276" height="1011" alt="osTicketsystem2" src="https://github.com/user-attachments/assets/fde4585f-7d2c-4628-a810-d40cb5585abb" />
 
+**Was ich hier gelernt habe** : Prioritäten und Zuweisungen
 
 ## Status
 In Arbeit
