@@ -3,7 +3,7 @@
 Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bis zur Lösung praktisch zu üben.
 
 ## Ziel
-- Verstehen, wie ein Ticketsystem im IT-Support funktionier- Tickets erfassen, priorisieren, bearbeiten und eskalieren
+- Verstehen, wie ein Ticketsystem im IT-Support funktioniert- Tickets erfassen, priorisieren, bearbeiten und eskalieren
 - Eigene Lösungen dokumentieren
 
 ## Umgebung
@@ -41,7 +41,7 @@ Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bi
 |---|---|---|---|
 | 1 | Drucker druckt nicht | Normal | Gelöst und geschlossen |
 
- ## Ticket-Szenarien
+ ## Ticket-Szenarien : Drucker funktioniert nicht 
 <img width="1276" height="1017" alt="osTicketsystem" src="https://github.com/user-attachments/assets/977f005d-03d8-4a63-88ad-2a8b3cd0c718" />
 
 ## Geschlossenes Ticket
