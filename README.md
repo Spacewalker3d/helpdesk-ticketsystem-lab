@@ -35,6 +35,18 @@ Selbst aufgesetztes Ticketsystem, um den Ablauf im IT-Support von der Anfrage bi
 ![Screenshot 2](screenshots/02-NAME.png)
 ![Screenshot 3](screenshots/03-NAME.png)
 
+## Bearbeitete Tickets
+
+| # | Problem | Priorität | Ergebnis |
+|---|---|---|---|
+| 1 | Drucker druckt nicht | Normal | Gelöst und geschlossen |
+
+ ## Ticket-Szenarien
+<img width="1276" height="1017" alt="osTicketsystem" src="https://github.com/user-attachments/assets/977f005d-03d8-4a63-88ad-2a8b3cd0c718" />
+
+## Geschlossenes Ticket
+<img width="1276" height="1011" alt="osTicketsystem2" src="https://github.com/user-attachments/assets/fde4585f-7d2c-4628-a810-d40cb5585abb" />
+
 
 ## Status
 In Arbeit
